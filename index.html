@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sardar Al Imran</title>
+<meta name="description" content="Sardar Al Imran, Lecturer in Development Studies at BRAC University, Dhaka. Research on locally led adaptation, coastal disaster resilience and climate justice in Bangladesh.">
+<meta property="og:title" content="Sardar Al Imran | BRAC University">
+<meta property="og:description" content="Research on locally led adaptation, coastal disaster resilience and climate justice in Bangladesh.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2b2d'/%3E%3Cpath d='M14 18c10 6 2 14 12 20s16-2 24 8' fill='none' stroke='%23f0532d' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<!-- All text on this site lives in content.js. Edit that file, not this one. -->
+<script src="content.js"></script>
+<style>
+/* VOICE calm and scholarly: few hues, fine detail, air
+   IDEA a hydrographic chart of the Bengal delta, channels braiding toward the sea
+   PICTURE arched portrait set among delta channels and char islands, drawn live in SVG
+   COLOUR white ground, estuary #0f2b2d fields top and bottom, signal #f0532d accent
+   TYPE Fraunces display + Inter text
+   LAYOUT laptop: name and actions left, channels and portrait bleeding right; phone: name, picture, actions */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1415);--ink:light-dark(#111a1b,#e3ebeb);--muted:light-dark(#566669,#97a8ab);--line:light-dark(#e0e6e6,#1e3134);--soft:light-dark(#f2f6f5,#0f1c1e);--deep:#0f2b2d;--deep2:#0a1f21;--on-deep:#eaf2f1;--on-deep-muted:#a9c2c0;--accent:#f0532d;--accent-ink:light-dark(#c2381a,#ff8463);--gut:max(5vw,16px);--side:calc(var(--gut) + max(0px,(100vw - 2*var(--gut) - 1240px)/2))}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration-color:color-mix(in srgb,var(--accent) 65%,transparent);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h3{font-size:20px;letter-spacing:-.01em}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding-block:clamp(44px,6vw,88px);padding-inline:var(--gut)}
+.band+.band{border-top:1px solid var(--line)}
+.soft{background:var(--soft)}
+.muted{color:var(--muted)}
+.nw{white-space:nowrap}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-inline:var(--gut)}
+.topin{display:flex;align-items:center;flex-wrap:wrap;column-gap:16px;min-height:64px}
+.brand{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:20px;text-decoration:none;white-space:nowrap;margin-right:auto}
+.navl{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.navl::-webkit-scrollbar{display:none}
+.navl a{padding:10px;font-size:15px;color:var(--muted);text-decoration:none;white-space:nowrap;flex:none}
+.navl a:hover,.navl a.on{color:var(--ink)}
+.navl a.on{box-shadow:inset 0 -2px 0 var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;font:600 15px/1 Inter,system-ui,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s}
+.btn.accent{background:var(--accent);color:#fff}
+.btn.accent:hover{background:#d8411d}
+.btn.ghost{border-color:rgba(234,242,241,.45);color:var(--on-deep);background:transparent}
+.btn.ghost:hover{background:rgba(234,242,241,.1)}
+.btn:disabled{opacity:.6;cursor:wait}
+.hero{background:var(--deep);color:var(--on-deep);overflow:hidden;--padb:clamp(40px,6vw,96px);padding-block:var(--padb);border:0}
+.hgrid{display:grid;gap:26px;grid-template-areas:"head" "pic" "body"}
+.hhead{grid-area:head}
+.hbody{grid-area:body}
+.hero h1{font-size:clamp(48px,7.4vw,96px);line-height:1;color:#fff}
+.role{margin-top:18px;font-size:17px;color:var(--on-deep-muted);max-width:34ch}
+.tag{font-size:clamp(18px,1.7vw,21px);line-height:1.5;max-width:32em;margin-bottom:26px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.plinks{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:24px;font-size:15px}
+.plinks a{display:inline-block;padding-block:8px;color:var(--on-deep)}
+.hpic{grid-area:pic;position:relative;display:grid;place-items:center;min-height:360px;margin-inline:calc(-1*var(--gut));padding:30px 0}
+.hpic svg{position:absolute;inset:0;width:100%;height:100%;-webkit-mask-image:linear-gradient(180deg,transparent,#000 16%,#000 84%,transparent);mask-image:linear-gradient(180deg,transparent,#000 16%,#000 84%,transparent)}
+.ch{fill:none;stroke:rgba(169,205,200,.3);stroke-width:1;stroke-linejoin:round}
+.ch.hi{stroke:var(--accent);stroke-width:1.5;stroke-dasharray:16 20;opacity:.85;animation:flow 5s linear infinite}
+.bar{fill:rgba(234,242,241,.05);stroke:rgba(169,205,200,.28);stroke-width:1}
+@keyframes flow{to{stroke-dashoffset:-72}}
+.portrait{position:relative;z-index:1;margin:0;width:min(62vw,250px);aspect-ratio:4/5}
+.portrait::before{content:"";position:absolute;inset:-10px;border:1px solid var(--accent);border-radius:999px 999px 26px 26px;transform:translate(14px,14px)}
+.portrait img{position:relative;width:100%;height:100%;object-fit:cover;object-position:50% 28%;border-radius:999px 999px 18px 18px;background:#183b3e}
+@media(min-width:900px){
+.hgrid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-areas:"head pic" "body pic";column-gap:40px}
+.hhead{align-self:end}
+.hbody{align-self:start}
+.hpic{margin:calc(-1*var(--padb)) calc(-1*var(--side)) calc(-1*var(--padb)) 0;padding:var(--padb) var(--side) var(--padb) 0;min-height:600px}
+.hpic svg{-webkit-mask-image:linear-gradient(90deg,transparent,#000 32%);mask-image:linear-gradient(90deg,transparent,#000 32%)}
+.portrait{width:min(100%,330px)}
+}
+.sec{display:grid;gap:24px}
+.sec h2{font-size:clamp(32px,3.4vw,44px)}
+.lede{color:var(--muted);margin-top:12px;font-size:15px;max-width:30ch}
+@media(min-width:900px){.sec{grid-template-columns:minmax(0,14rem) minmax(0,1fr);column-gap:56px}.sec>header{position:sticky;top:96px;align-self:start}}
+.about{display:grid;gap:36px}
+.about p{font-size:17px;max-width:65ch}
+.about p+p{margin-top:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 30px}
+.chips li{padding:7px 13px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:var(--soft)}
+.now li{padding:10px 0 10px 18px;position:relative;border-top:1px solid var(--line);font-size:15px}
+.now li::before{content:"";position:absolute;left:0;top:19px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.ngrid{display:grid;gap:16px}
+.note{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.note time{font-size:13px;font-weight:600;color:var(--accent-ink)}
+.note h3{font-size:21px;line-height:1.2}
+.note p{font-size:15px}
+.note .more{margin-top:auto;padding-top:4px;font-size:14px;font-weight:600}
+.rows{border-top:1px solid var(--line)}
+.prow{display:grid;gap:6px 28px;padding:22px 0;border-bottom:1px solid var(--line)}
+.prow .when{font-size:14px;color:var(--muted)}
+.prow .when b{display:block;color:var(--ink);font-size:15px}
+.prow h3{font-size:19px;line-height:1.3}
+.prow .meta{font-size:15px;color:var(--muted);margin-top:6px}
+.amt{font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ptools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.chipb{min-height:44px;padding:0 15px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 14px Inter,system-ui,sans-serif;cursor:pointer}
+.chipb span{opacity:.6;margin-left:6px;font-variant-numeric:tabular-nums}
+.chipb[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#pq{font:16px Inter,system-ui,sans-serif;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);width:min(100%,280px)}
+.pcount{font-size:14px;color:var(--muted);margin:14px 0 4px}
+.yr{display:grid;gap:2px 28px;padding:18px 0;border-top:1px solid var(--line)}
+.yr>h3{font-size:34px;color:var(--muted);font-variant-numeric:tabular-nums}
+.pub{padding:10px 0 14px}
+.pub+.pub{border-top:1px dashed var(--line)}
+.pt{font-weight:600;font-size:17px;line-height:1.38;text-decoration:none}
+.pt:hover{text-decoration:underline}
+.pa,.pv{font-size:14.5px;margin-top:4px}
+.pa{color:var(--muted)}
+.me{color:var(--ink);font-weight:600}
+.ty{display:inline-block;font-size:13px;padding:1px 8px;margin-left:6px;border:1px solid var(--line);border-radius:6px;background:var(--soft);white-space:nowrap}
+.doi{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.empty{padding:28px 0;color:var(--muted)}
+.two{display:grid;gap:40px}
+.tl{margin-top:16px}
+.tl li{position:relative;padding:0 0 22px 24px;border-left:1px solid var(--line)}
+.tl li:last-child{padding-bottom:4px}
+.tl li::before{content:"";position:absolute;left:-6px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.tl li:first-child::before{background:var(--accent)}
+.tl .when{font-size:14px;color:var(--muted)}
+.tl b{display:block;font-size:17px;line-height:1.35}
+.tl .org{font-size:15px}
+.tl .th{font-size:14.5px;color:var(--muted);font-style:italic;margin-top:4px}
+.trow{display:grid;gap:4px 24px;padding:16px 0;border-bottom:1px solid var(--line)}
+.trow .when{font-size:14px;color:var(--muted);white-space:nowrap}
+.trow b{font-weight:600}
+.trow.one{grid-template-columns:minmax(0,1fr)!important}
+.trow .sub{font-size:14.5px;color:var(--muted)}
+.blk+.blk{margin-top:40px}
+.blk>h3{margin-bottom:6px}
+.contact{background:var(--deep);color:var(--on-deep);border:0}
+.contact h2{color:#fff}
+.contact .lede{color:var(--on-deep-muted)}
+.cgrid{display:grid;gap:40px}
+form{display:grid;gap:16px}
+.row2{display:grid;gap:16px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select,textarea{font:16px/1.4 Inter,system-ui,sans-serif;color:var(--on-deep);background:rgba(255,255,255,.06);border:1px solid rgba(234,242,241,.28);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+select option{color:#111;background:#fff}
+textarea{min-height:150px;resize:vertical}
+.contact input:focus,.contact select:focus,.contact textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.fend{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.status{font-size:15px}
+.status.ok{color:#a6e8cc}
+.status.err{color:#ffb6a3}
+.ci{padding:16px 0;border-top:1px solid rgba(234,242,241,.18)}
+.ci h3{font:600 14px Inter,system-ui,sans-serif;color:var(--on-deep-muted);letter-spacing:0;margin-bottom:4px}
+.ci p{font-size:16px}
+.ci a{color:var(--on-deep)}
+.copy{margin-left:8px;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid rgba(234,242,241,.35);background:transparent;color:var(--on-deep);font:500 13px Inter,system-ui,sans-serif;cursor:pointer}
+.foot{background:var(--deep2);color:var(--on-deep-muted);font-size:14px;padding:22px var(--gut)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.foot a{color:var(--on-deep)}
+.err{background:#fff3ef;color:#7a1d08;border:1px solid #f0532d;padding:16px var(--gut);font-size:15px}
+@media(min-width:720px){
+.about{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
+.ngrid,.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.prow{grid-template-columns:11rem minmax(0,1fr) auto}
+.yr{grid-template-columns:5.5rem minmax(0,1fr)}
+.yr>h3{position:sticky;top:96px;align-self:start}
+.trow{grid-template-columns:9.5rem minmax(0,1fr)}
+.cgrid{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+}
+@media(min-width:1100px){.trows2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}}
+@media(min-width:560px){.row2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:899px){html{scroll-padding-top:120px}.navl{order:3;width:calc(100% + 2*var(--gut));margin-inline:calc(-1*var(--gut));padding:0 var(--gut) 4px}.topin{min-height:56px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ch.hi{animation:none}}
+</style>
+</head>
+<body>
+<div class="err" id="err" hidden>content.js has an error, so the page cannot show your content. Open content.js and undo the last change (look for a missing comma or quote).</div>
+
+<header class="top">
+  <div class="wrap topin">
+    <a class="brand" href="#top" id="brand">Sardar Al Imran</a>
+    <nav class="navl" id="navl" aria-label="Sections">
+      <a href="#about">About</a><a href="#notes">Notes</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#teaching">Teaching</a><a href="#talks">Talks</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn accent" data-cv href="assets/Sardar_Al_Imran_CV.pdf" download>CV</a>
+  </div>
+</header>
+
+<main>
+<section class="band hero" id="top">
+  <div class="wrap hgrid">
+    <div class="hhead">
+      <h1 id="h-name">Sardar Al Imran</h1>
+      <p class="role" id="h-role"></p>
+    </div>
+    <div class="hpic">
+      <svg id="delta" aria-hidden="true"></svg>
+      <figure class="portrait"><img id="h-photo" src="assets/photo.jpg" alt="Portrait of Sardar Al Imran" width="880" height="1100"></figure>
+    </div>
+    <div class="hbody">
+      <p class="tag" id="h-tag"></p>
+      <div class="acts">
+        <a class="btn accent" data-cv href="assets/Sardar_Al_Imran_CV.pdf" download>Download CV</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+      <ul class="plinks" id="h-links"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap sec">
+    <header><h2>About</h2></header>
+    <div class="about">
+      <div id="about-text"></div>
+      <aside>
+        <h3>Research interests</h3>
+        <ul class="chips" id="interests"></ul>
+        <h3>Currently</h3>
+        <ul class="now" id="now"></ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="notes">
+  <div class="wrap sec">
+    <header><h2>Notes</h2><p class="lede">Updates from my research, teaching and fieldwork.</p></header>
+    <div class="ngrid" id="notes-list"></div>
+  </div>
+</section>
+
+<section class="band" id="research">
+  <div class="wrap sec">
+    <header><h2>Research projects</h2><p class="lede">Funded projects I lead or advise.</p></header>
+    <ul class="rows" id="projects"></ul>
+  </div>
+</section>
+
+<section class="band" id="publications">
+  <div class="wrap sec">
+    <header><h2>Publications</h2><p class="lede">Titles link to the published version.</p></header>
+    <div>
+      <div class="ptools">
+        <div class="filters" id="pfilters" role="group" aria-label="Filter by type"></div>
+        <input id="pq" type="search" placeholder="Search title, author, journal" aria-label="Search publications">
+      </div>
+      <p class="pcount" id="pcount" aria-live="polite"></p>
+      <div id="plist"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="experience">
+  <div class="wrap sec">
+    <header><h2>Experience and education</h2></header>
+    <div class="two">
+      <div><h3>Experience</h3><ul class="tl" id="exp"></ul></div>
+      <div><h3>Education</h3><ul class="tl" id="edu"></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="teaching">
+  <div class="wrap sec">
+    <header><h2>Teaching and mentorship</h2></header>
+    <div>
+      <div class="blk"><h3>Courses</h3><ul id="courses"></ul></div>
+      <div class="blk"><h3>Thesis supervision</h3><ul id="supervision"></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="talks">
+  <div class="wrap sec">
+    <header><h2>Talks, awards and training</h2></header>
+    <div>
+      <div class="blk"><h3>Talks and conference presentations</h3><ul id="talk-list"></ul></div>
+      <div class="blk"><h3>Awards</h3><ul class="trows2" id="awards"></ul></div>
+      <div class="blk"><h3>Membership</h3><ul id="members"></ul></div>
+      <div class="blk"><h3>Training and workshops</h3><ul class="trows2" id="training"></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap sec">
+    <header><h2>Get in touch</h2><p class="lede">Research collaboration, student supervision, media or teaching queries. Your message comes straight to my inbox.</p></header>
+    <div class="cgrid">
+      <form id="cform" novalidate>
+        <div class="row2">
+          <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
+          <label for="f-email">Your email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <label for="f-topic">Topic
+          <select id="f-topic" name="topic">
+            <option>Research collaboration</option><option>Student supervision or thesis</option><option>Teaching or course query</option><option>Media or speaking invitation</option><option>Other</option>
+          </select>
+        </label>
+        <label for="f-msg">Message<textarea id="f-msg" name="message" required minlength="10"></textarea></label>
+        <label class="hp" aria-hidden="true">Leave this empty<input type="checkbox" id="f-bot" name="botcheck" tabindex="-1"></label>
+        <div class="fend"><button class="btn accent" id="f-send" type="submit">Send message</button><p class="status" id="f-status" role="status" aria-live="polite"></p></div>
+      </form>
+      <div>
+        <div class="ci"><h3>Email</h3><p><a id="c-email" href="#"></a><button class="copy" id="c-copy" type="button">Copy</button></p></div>
+        <div class="ci"><h3>Office</h3><p id="c-office"></p></div>
+        <div class="ci"><h3>Profiles</h3><p id="c-links"></p></div>
+        <div class="ci"><h3>Curriculum vitae</h3><p><a data-cv href="assets/Sardar_Al_Imran_CV.pdf" download>Download CV (PDF)</a></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap"><span id="f-copy"></span><a href="#top">Back to top</a></div></footer>
+
+<script>
+{
+const S = window.SITE;
+const $ = id => document.getElementById(id);
+if (!S) { $('err').hidden = false; }
+else {
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const safe = u => { u = String(u || '').trim(); return /^(https?:|mailto:)/i.test(u) || !/^[a-z][a-z0-9+.-]*:/i.test(u) ? u : '#'; };
+  const ext = u => /^https?:/i.test(u);
+  const link = (u, t, cls) => u ? `<a ${cls ? `class="${cls}" ` : ''}href="${esc(safe(u))}"${ext(u) ? ' target="_blank" rel="noopener"' : ''}>${esc(t)}</a>` : esc(t);
+  const M = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const fmt = d => { const [y, m, dd] = String(d).split('-'); return m ? `${dd ? +dd + ' ' : ''}${M[+m - 1]} ${y}` : y; };
+  const list = (arr) => Array.isArray(arr) ? arr : [];
+
+  /* hero */
+  document.title = S.name;
+  $('brand').textContent = S.name;
+  $('h-name').textContent = S.name;
+  $('h-role').textContent = `${S.role}, ${S.affiliation}`;
+  $('h-tag').textContent = S.tagline;
+  $('h-photo').src = S.photo; $('h-photo').alt = `Portrait of ${S.name}`;
+  const cvName = S.cv.split('/').pop() || 'CV.pdf';
+  document.querySelectorAll('[data-cv]').forEach(a => { a.href = safe(S.cv); a.setAttribute('download', cvName); });
+  /* inside the claude.ai preview, downloads go through its save dialog; on the live site the plain link is used */
+  let saver = null;
+  try { window.claude?.use?.('downloads').then(n => { saver = n; }, () => {}); } catch (_) {}
+  document.addEventListener('click', e => {
+    const a = e.target.closest('[data-cv]');
+    if (!a || !saver) return;
+    e.preventDefault();
+    fetch(a.getAttribute('href')).then(r => r.blob()).then(b => saver.save({ filename: cvName, data: b })).catch(() => {});
+  });
+  const profs = list(S.links).map(l => link(l.url, l.label));
+  $('h-links').innerHTML = profs.map(h => `<li>${h}</li>`).join('') + `<li><a href="mailto:${esc(S.email)}">${esc(S.email)}</a></li>`;
+
+  /* about */
+  $('about-text').innerHTML = list(S.about).map(p => `<p>${esc(p)}</p>`).join('');
+  $('interests').innerHTML = list(S.interests).map(t => `<li>${esc(t)}</li>`).join('');
+  $('now').innerHTML = list(S.now).map(t => `<li>${esc(t)}</li>`).join('');
+
+  /* notes */
+  const notes = list(S.notes).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  $('notes-list').innerHTML = notes.map(n => `<article class="note"><time datetime="${esc(n.date)}">${esc(fmt(n.date))}</time><h3>${esc(n.title)}</h3><p>${esc(n.text)}</p>${n.link ? link(n.link, 'Read more', 'more') : ''}</article>`).join('') || '<p class="muted">No notes yet.</p>';
+
+  /* projects */
+  $('projects').innerHTML = list(S.projects).map(p => `<li class="prow"><div class="when"><b>${esc(p.role)}</b>${esc(p.period)}</div><div><h3>${esc(p.title)}</h3><p class="meta">${esc(p.funder)}${p.lead ? `<br>${esc(p.lead)}` : ''}</p></div><div class="amt">${esc(p.grant)}</div></li>`).join('');
+
+  /* publications */
+  const TYPES = { all: 'All', article: 'Journal articles', chapter: 'Book chapters', abstract: 'Conference abstracts', commentary: 'Commentary' };
+  const pubs = list(S.publications);
+  const st = { type: 'all', q: '' };
+  const counts = pubs.reduce((c, p) => (c[p.type] = (c[p.type] || 0) + 1, c), { all: pubs.length });
+  const types = Object.keys(TYPES).filter(t => counts[t]);
+  const meRx = /(Al Imran, S\.|Imran, S\. ?A\.)/g;
+  const drawFilters = () => { $('pfilters').innerHTML = types.map(t => `<button type="button" class="chipb" data-t="${t}" aria-pressed="${st.type === t}">${TYPES[t]}<span>${counts[t]}</span></button>`).join(''); };
+  const pubHtml = p => {
+    const doi = /^https?:\/\/(dx\.)?doi\.org\//i.test(p.url || '') ? p.url.replace(/^https?:\/\/(dx\.)?doi\.org\//i, '') : '';
+    return `<article class="pub">${p.url ? link(p.url, p.title, 'pt') : `<span class="pt">${esc(p.title)}</span>`}
+      <div class="pa">${esc(p.authors).replace(meRx, '<span class="me">$1</span>')}</div>
+      <div class="pv"><i>${esc(p.venue)}</i>${p.details ? `, ${esc(p.details)}` : ''}${p.type !== 'article' && TYPES[p.type] ? `<span class="ty">${esc(TYPES[p.type].replace(/s$/, ''))}</span>` : ''}</div>
+      ${doi ? `<div class="doi">DOI ${link(p.url, doi)}</div>` : ''}</article>`;
+  };
+  const drawPubs = () => {
+    const q = st.q.trim().toLowerCase();
+    const shown = pubs.filter(p => (st.type === 'all' || p.type === st.type) && (!q || [p.title, p.authors, p.venue, p.year].join(' ').toLowerCase().includes(q)));
+    const years = [...new Set(shown.map(p => p.year))].sort((a, b) => b - a);
+    $('pcount').textContent = `Showing ${shown.length} of ${pubs.length}`;
+    $('plist').innerHTML = years.map(y => `<div class="yr"><h3>${esc(y)}</h3><div>${shown.filter(p => p.year === y).map(pubHtml).join('')}</div></div>`).join('') || `<p class="empty">Nothing matches “${esc(st.q)}”. Try another word or choose All.</p>`;
+  };
+  $('pfilters').addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (!b) return; st.type = b.dataset.t; drawFilters(); drawPubs(); });
+  $('pq').addEventListener('input', e => { st.q = e.target.value; drawPubs(); });
+  drawFilters(); drawPubs();
+
+  /* experience, education, teaching */
+  $('exp').innerHTML = list(S.experience).map(x => `<li><div class="when">${esc(x.period)}</div><b>${esc(x.title)}</b><div class="org">${link(x.url, x.org)}</div></li>`).join('');
+  $('edu').innerHTML = list(S.education).map(x => `<li><div class="when">${esc(x.period)}</div><b>${esc(x.degree)}</b><div class="org">${esc(x.org)}</div>${x.thesis ? `<div class="th">Thesis: ${esc(x.thesis)}</div>` : ''}</li>`).join('');
+  $('courses').innerHTML = list(S.courses).map(c => `<li class="trow"><div class="when">${esc(c.code)}</div><div><b>${esc(c.title)}</b><div class="sub">${esc(c.where)}</div></div></li>`).join('');
+  $('supervision').innerHTML = list(S.supervision).map(c => `<li class="trow"><div class="when">${esc(c.period)}</div><div><b>${esc(c.topic)}</b><div class="sub">${esc(c.where)}</div></div></li>`).join('');
+
+  /* talks, awards, membership, training */
+  $('talk-list').innerHTML = list(S.talks).map(t => `<li class="trow"><div class="when">${esc(t.date)}</div><div><b>${esc(t.title)}</b><div class="sub">${esc(t.kind)}, ${esc(t.event)}</div></div></li>`).join('');
+  $('awards').innerHTML = list(S.awards).map(a => `<li class="trow one"><div><b>${esc(a.title)}</b><div class="sub">${esc(a.detail)}</div></div></li>`).join('');
+  $('members').innerHTML = list(S.memberships).map(m => `<li class="trow"><div class="when">${esc(m.period)}</div><div><b>${esc(m.title)}</b><div class="sub">${link(m.url, m.org)}</div></div></li>`).join('');
+  $('training').innerHTML = list(S.training).map(t => `<li class="trow"><div class="when">${esc(t.date)}</div><div><b>${esc(t.title)}</b><div class="sub">${esc(t.by)}</div></div></li>`).join('');
+
+  /* contact */
+  $('c-email').textContent = S.email; $('c-email').href = 'mailto:' + S.email;
+  $('c-office').textContent = S.office;
+  $('c-links').innerHTML = profs.join('<br>');
+  $('f-copy').textContent = `© ${new Date().getFullYear()} ${S.name}. Last updated ${S.lastUpdated}.`;
+  $('c-copy').addEventListener('click', e => {
+    const b = e.currentTarget;
+    const done = t => { b.textContent = t; setTimeout(() => { b.textContent = 'Copy'; }, 2000); };
+    try { navigator.clipboard.writeText(S.email).then(() => done('Copied'), () => done('Select to copy')); } catch (_) { done('Select to copy'); }
+  });
+  const form = $('cform'), send = $('f-send'), stt = $('f-status');
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    if ($('f-bot').checked) return;
+    const name = $('f-name').value.trim(), email = $('f-email').value.trim(), topic = $('f-topic').value, message = $('f-msg').value.trim();
+    send.disabled = true; send.textContent = 'Sending…'; stt.className = 'status'; stt.textContent = '';
+    try {
+      const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ access_key: S.web3formsKey, subject: `Website message: ${topic}`, from_name: `${S.name} website`, name, email, topic, message }) });
+      const j = await r.json();
+      if (!r.ok || !j.success) throw new Error(j.message || 'Not sent');
+      stt.className = 'status ok'; stt.textContent = `Thank you, ${name}. Your message has been sent, and I will reply to ${email}.`;
+      form.reset();
+    } catch (err) {
+      stt.className = 'status err'; stt.textContent = `Sorry, the message could not be sent right now. Please email ${S.email} directly.`;
+    } finally { send.disabled = false; send.textContent = 'Send message'; }
+  });
+
+  /* structured data for search engines */
+  const ld = document.createElement('script'); ld.type = 'application/ld+json';
+  ld.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Person', name: S.name, jobTitle: S.role, email: 'mailto:' + S.email,
+    affiliation: { '@type': 'CollegeOrUniversity', name: 'BRAC University' }, sameAs: list(S.links).map(l => l.url) }).replace(/</g, '\\u003c');
+  document.head.appendChild(ld);
+}
+
+/* active section in the menu */
+const navLinks = [...document.querySelectorAll('#navl a')];
+const spy = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) navLinks.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id)); }), { rootMargin: '-40% 0px -55% 0px' });
+navLinks.forEach(a => { const s = document.querySelector(a.getAttribute('href')); if (s) spy.observe(s); });
+
+/* delta channels behind the portrait */
+const svg = document.getElementById('delta');
+const drawDelta = () => {
+  const W = svg.clientWidth, H = svg.clientHeight;
+  if (!W || !H) return;
+  let seed = 11;
+  const r = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const n = Math.max(10, Math.min(36, Math.round(W / 26)));
+  let out = '';
+  for (let k = 0; k < 6; k++) {
+    const cx = r() * W, cy = r() * H, rx = 34 + r() * 60, ry = 4 + r() * 5, a = 80 + r() * 16;
+    out += `<ellipse class="bar" cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" rx="${rx.toFixed(1)}" ry="${ry.toFixed(1)}" transform="rotate(${a.toFixed(1)} ${cx.toFixed(1)} ${cy.toFixed(1)})"/>`;
+  }
+  for (let i = 0; i < n; i++) {
+    const x0 = W * (i + .5) / n + (r() - .5) * W / n * .7, A = 6 + r() * 22, L = 70 + r() * 140, p = r() * 6.28;
+    let d = '';
+    for (let y = -20; y <= H + 20; y += 16) {
+      const t = y / H;
+      const x = x0 + (x0 - W * .45) * .3 * t + A * Math.sin(y / L + p) + A * .4 * Math.sin(y / (L * .38) + p * 1.7);
+      d += (d ? 'L' : 'M') + x.toFixed(1) + ' ' + y;
+    }
+    out += `<path class="ch${i % 6 === 2 ? ' hi' : ''}" d="${d}"/>`;
+  }
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.innerHTML = out;
+};
+const deltaObs = new ResizeObserver(drawDelta);
+deltaObs.observe(svg);
+}
+</script>
+</body>
+</html>
